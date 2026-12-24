@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Life planner</title>
+<meta name="description" content="Goals, roadmap, calendar, habits, vision board and journal, saved on your own device.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; connect-src 'self' https://www.googleapis.com https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#2145c7">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..850&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#today"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1 28 13 8l5 8 3-4 10 16z" fill="currentColor"/><path d="m13 8-4 7 3-1 2 2 2-3z" fill="var(--sun)"/></svg>Life planner</a>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+<p id="note" role="status" hidden></p>
+<div id="due" role="status" hidden><span>Your Drive backup is due.</span><button class="b" data-act="bnow">Back up now</button></div>
+<main id="main"><p class="wait">Opening your planner…</p></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg" aria-labelledby="dlgt"><form id="form" novalidate></form></dialog>
+<dialog id="more" aria-label="More sections"><div id="moreList"></div></dialog>
+<script src="config.js"></script>
+<script src="store.js"></script>
+<script src="mountain.js"></script>
+<script src="backup.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

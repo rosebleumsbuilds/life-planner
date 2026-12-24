@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Planner setup guide</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..850&display=swap">
+<link rel="stylesheet" href="app.css">
+<style>.guide{max-width:720px}.guide h2{margin:34px 0 10px}.guide ol{list-style:decimal;padding-inline-start:22px;display:grid;gap:10px}.guide code{background:var(--panel);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}.guide p{margin-top:10px}</style>
+</head>
+<body>
+<header><a class="brand" href="./">Life planner</a></header>
+<main class="band"><div class="in guide">
+<h1>Setup guide</h1>
+<p>Your planner works without any of this. These steps turn on Google Drive backup. You do them once, and Google doesn’t charge for them.</p>
+<h2>Get your Google sign-in ID</h2>
+<ol>
+<li>Sign in to Google with the account you want backups to go to. Use that same account for every step here.</li>
+<li>Open the <a href="https://console.cloud.google.com/projectcreate">Google Cloud console</a> and create a project. Any name works, such as “Life planner”.</li>
+<li>With that project selected, open the <a href="https://console.cloud.google.com/apis/library/drive.googleapis.com">Google Drive API page</a> and press Enable.</li>
+<li>Open <a href="https://console.cloud.google.com/auth/overview">Google Auth Platform</a> and press Get started. Enter the app name and your email address.</li>
+<li>For the audience, choose <b>Personal</b> if it’s offered. It limits sign-in to your own account. If you only see External, choose that, finish, then open Audience and press <b>Publish app</b>. Without that, Google asks you to approve the planner again every 7 days.</li>
+<li>Open <a href="https://console.cloud.google.com/auth/clients">Clients</a> and press Create client. If a client was already made for you, open it instead. The application type is <b>Web application</b>.</li>
+<li>Under Authorized JavaScript origins, add <code id="origin">your site’s address</code> exactly as shown, with nothing after it.</li>
+<li>Save, then copy the <b>Client ID</b>. It ends in <code>.apps.googleusercontent.com</code>. Leave the client secret alone. The planner never needs it, and you shouldn’t share it.</li>
+</ol>
+<h2>Connect the planner</h2>
+<ol>
+<li>In the planner, open Backup, paste the ID and press Save.</li>
+<li>Press Connect Google Drive, choose the same account and allow access. Google should say the planner can use only the specific files you use with this app.</li>
+<li>Do the same on your other devices.</li>
+</ol>
+<h2>Keep your entries safe</h2>
+<ol>
+<li>On an iPhone or iPad, add the planner to your Home Screen from Safari’s Share menu, and use it from there. Safari can clear a website’s saved data after about a week without a visit.</li>
+<li>Don’t use a private window. It forgets everything when you close it.</li>
+<li>Clearing your browser’s site data erases the planner on that device. Back up first.</li>
+<li>To let scheduled backups run without a button press, allow pop-ups for this site in your browser’s settings. Google’s sign-in window opens and closes by itself.</li>
+</ol>
+</div></main>
+<script src="setup.js"></script>
+</body>
+</html>
