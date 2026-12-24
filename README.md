@@ -20,7 +20,7 @@ Then follow `setup.html` on the site to turn on Drive backup.
 | `mountain.js` | Draws the climb |
 | `store.js` | Saves entries and photos, and combines copies from two devices |
 | `backup.js` | Google sign-in and Drive backup |
-| `setup.html`, `privacy.html` | Backup setup guide and privacy policy |
+| `setup.html`, `privacy.html`, `terms.html` | Backup setup guide, privacy policy and terms of service |
 | `config.js` | Optional place for your Google sign-in ID |
 | `sw.js`, `manifest.webmanifest` | Offline use and installing to a home screen |
 
