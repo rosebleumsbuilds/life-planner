@@ -102,7 +102,7 @@ const year = () => V.year || (D(today()).getMonth() === 11 && !goalsOf(D(today()
 const inYear = () => { const y = year(), t = today(); return t < `${y}-01-01` ? `${y}-01-01` : t > `${y}-12-31` ? `${y}-12-31` : t; };
 const anchor = () => V.anchor || inYear();
 function yearPick() {
-  const y = D(today()).getFullYear(), l = new Set([year(), ...Object.values(S.goals).map(g => +g.year)]); for (let i = -1; i < 6; i++) l.add(y + i);
+  const y = D(today()).getFullYear(), l = new Set([year(), ...Object.values(S.goals).map(g => +g.year)]); for (let i = 1; i < 6; i++) l.add(y + i);
   return `<select id="yr" aria-label="Year">${[...l].sort().map(x => `<option ${x === year() ? 'selected' : ''}>${x}</option>`).join('')}</select>`;
 }
 const btn = (label, act, cls = '', data = {}) => `<button type="button" class="b ${cls}" data-act="${act}"${Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')}>${label}</button>`;
