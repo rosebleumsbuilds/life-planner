@@ -31,6 +31,11 @@
 <li>Press Connect Google Drive, choose the same account and allow access. Google should say the planner can use only the specific files you use with this app.</li>
 <li>Do the same on your other devices.</li>
 </ol>
+<h2>If Google won’t let you in</h2>
+<p><b>“Has not completed the Google verification process”, Error 403: access_denied.</b> Your sign-in app is still in Testing. Open <a href="https://console.cloud.google.com/auth/audience">Audience</a>, check that your planner project is selected, and press <b>Publish app</b>. Then connect again. This lets Google accounts sign in to the planner. It doesn’t make your entries or your Drive public.</p>
+<p>If you can’t publish, add your backup account under Test users on the same page. Google will then ask you to approve the planner again every 7 days.</p>
+<p><b>“Error 400: origin_mismatch”.</b> The address under Authorized JavaScript origins doesn’t match this site. Check it against step 7. A change can take a few minutes to work.</p>
+<p><b>“client_user_mismatch”.</b> Your sign-in app is Personal, so it only accepts the Google account that created it.</p>
 <h2>Keep your entries safe</h2>
 <ol>
 <li>On an iPhone or iPad, add the planner to your Home Screen from Safari’s Share menu, and use it from there. Safari can clear a website’s saved data after about a week without a visit.</li>
