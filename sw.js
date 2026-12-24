@@ -1,6 +1,6 @@
 // Keeps a copy of the planner's own files so it opens without a connection. Your entries are not in here.
 const CACHE = 'life-planner-app';
-const FILES = ['./', 'app.css', 'config.js', 'store.js', 'mountain.js', 'backup.js', 'app.js', 'manifest.webmanifest', 'icon-192.png'];
+const FILES = ['./', 'app.css', 'config.js', 'store.js', 'mountain.js', 'backup.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'logo.svg'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
