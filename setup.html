@@ -20,6 +20,7 @@
 <li>Open the <a href="https://console.cloud.google.com/projectcreate">Google Cloud console</a> and create a project. Any name works, such as “Life planner”.</li>
 <li>With that project selected, open the <a href="https://console.cloud.google.com/apis/library/drive.googleapis.com">Google Drive API page</a> and press Enable.</li>
 <li>Open <a href="https://console.cloud.google.com/auth/overview">Google Auth Platform</a> and press Get started. Enter the app name and your email address.</li>
+<li>If Google asks for more under <a href="https://console.cloud.google.com/auth/branding">Branding</a>, use these addresses. Home page: <code id="home">your planner’s address</code>. Privacy policy: <code id="privacy">your planner’s address, then privacy.html</code>. Authorized domain: <code id="domain">your site’s domain</code>. You can leave the terms of service and the logo empty.</li>
 <li>For the audience, choose <b>Personal</b> if it’s offered. It limits sign-in to your own account. If you only see External, choose that, finish, then open Audience and press <b>Publish app</b>. Without that, Google asks you to approve the planner again every 7 days.</li>
 <li>Open <a href="https://console.cloud.google.com/auth/clients">Clients</a> and press Create client. If a client was already made for you, open it instead. The application type is <b>Web application</b>.</li>
 <li>Under Authorized JavaScript origins, add <code id="origin">your site’s address</code> exactly as shown, with nothing after it.</li>
@@ -34,7 +35,7 @@
 <h2>If Google won’t let you in</h2>
 <p><b>“Has not completed the Google verification process”, Error 403: access_denied.</b> Your sign-in app is still in Testing. Open <a href="https://console.cloud.google.com/auth/audience">Audience</a>, check that your planner project is selected, and press <b>Publish app</b>. Then connect again. This lets Google accounts sign in to the planner. It doesn’t make your entries or your Drive public.</p>
 <p>If you can’t publish, add your backup account under Test users on the same page. Google will then ask you to approve the planner again every 7 days.</p>
-<p><b>“Error 400: origin_mismatch”.</b> The address under Authorized JavaScript origins doesn’t match this site. Check it against step 7. A change can take a few minutes to work.</p>
+<p><b>“Error 400: origin_mismatch”.</b> The address under Authorized JavaScript origins doesn’t match this site. Check it against the address shown in the steps above. A change can take a few minutes to work.</p>
 <p><b>“client_user_mismatch”.</b> Your sign-in app is Personal, so it only accepts the Google account that created it.</p>
 <h2>Keep your entries safe</h2>
 <ol>
