@@ -62,7 +62,11 @@ function take(key, value) {
   if (!S[col]) return;
   if (value._gone) { delete S[col][id]; Gone[key] = value._gone; } else { S[col][id] = value; delete Gone[key]; }
 }
-if (tabs) tabs.onmessage = e => { take(e.data.key, e.data.value); Store.onchange(); };
+if (tabs) tabs.onmessage = async e => {
+  const { key, value } = e.data; take(key, value); Store.onchange();
+  const id = value.asset; if (!id || Photos.get(id) || Store.mem) return; // the picture itself isn't in the message
+  const b = await tx('photos', 'readonly', s => s.get(id)); if (b) { Photos.blobs[id] = b; Photos.urls[id] = URL.createObjectURL(b); Store.onchange(); }
+};
 
 // Whole item (new items, undo, restore)
 function put(col, id, data) {
